@@ -8,7 +8,7 @@ Features
 - Returns data in JSON format for use in external apps.
 - Runs entirely on your local machine.
 
-## 📦 Requirements
+##  Requirements
 - Python 3.9+
 - pip
 
