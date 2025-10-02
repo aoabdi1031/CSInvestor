@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "535684693814",
+    "project_id": "csinvestor-6bd32",
+    "storage_bucket": "csinvestor-6bd32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535684693814:android:831c3fdfc06057bdc4bd97",
+        "android_client_info": {
+          "package_name": "com.example.csinvestor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVHa8CI6dXx2wO8RwoMLwVs6NBB28Epok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

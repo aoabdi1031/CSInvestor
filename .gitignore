@@ -1,0 +1,39 @@
+# --- Android / Gradle ---
+# Generated with the help of AI
+.gradle/
+.idea/
+*.iml
+build/
+app/build/
+local.properties
+*.apk
+*.keystore
+.cxx/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# --- Virtual environment ---
+venv/
+env/
+.venv/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Project specific ---
+# SQLite database file
+BackendAPI/items
+# Firebase key (private)
+BackendAPI/firebase_key.json
+# Any token files
+*.env
+
+# --- Node/npm (if you add frontend later) ---
+node_modules/

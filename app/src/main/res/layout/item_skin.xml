@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:gravity="center_horizontal">
+
+    <!-- Item icon -->
+    <ImageView
+        android:id="@+id/itemIcon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Item Icon" />
+
+    <!-- Item name -->
+    <TextView
+        android:id="@+id/itemName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skin Name"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:paddingTop="4dp"
+        android:ellipsize="end"
+        android:singleLine="true" />
+
+    <!-- Items price -->
+    <TextView
+        android:id="@+id/itemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0.00"
+        android:textColor="@android:color/holo_green_light"
+        android:textSize="12sp"
+        android:paddingTop="2dp" />
+
+    <!-- 24h change -->
+    <TextView
+        android:id="@+id/itemChange24h"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+0.00%"
+        android:textSize="12sp"
+        android:paddingTop="2dp"
+        android:textColor="@android:color/holo_green_light" />
+
+
+</LinearLayout>
